@@ -81,6 +81,6 @@ Regional performance varies, highlighting opportunities for targeted strategies
 
 Low-performing products may require discontinuation or pricing optimization
 
-🚀 Outcome
+Outcome
 
 The final dashboard provides a consolidated, executive-level view of retail sales performance and supports informed decision-making for business stakeholders.
